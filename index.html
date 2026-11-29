@@ -184,16 +184,6 @@
 
     footer p { margin: 0; }
 
-    .week.available.topic { cursor: default; display: flex; flex-direction: column; }
-    .topic .week-title { margin: 0; font-size: 1rem; }
-    .topic-summary { margin: 12px 0 20px; color: var(--muted); font-size: .88rem; }
-    .topic-resources { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); }
-    .resource-group + .resource-group { margin-top: 16px; }
-    .resource-label { margin: 0 0 6px; color: var(--muted); font-size: .78rem; font-weight: 700; }
-    .resource-links { display: flex; flex-wrap: wrap; gap: 8px 12px; }
-    .resource-links a { color: var(--success); font-size: .82rem; text-decoration: none; text-underline-offset: 3px; }
-    .resource-links a:hover, .archive-links a:hover { color: var(--text); text-decoration: underline; }
-    .resource-links a:focus-visible, .archive-links a:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 4px; }
     .archive-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
     .archive-links a { color: var(--muted); text-decoration: none; text-underline-offset: 3px; }
 
@@ -220,96 +210,32 @@
       <div>
         <p class="eyebrow">IMPES · REDHARNESS</p>
         <h1>교육자료</h1>
-        <p class="intro">교육 항목별로 한국어·영어 슬라이드, 학습 노트와 실습 안내를 확인할 수 있습니다.</p>
+        <p class="intro">교육 항목을 선택하면 해당 자료 안내가 열립니다. 각 항목에서 한국어·영어 자료와 실습 안내를 확인할 수 있습니다.</p>
       </div>
       <div class="semester">2026 · 2학기</div>
     </header>
 
     <section class="weeks" aria-label="교육 항목별 자료">
-      <article class="week available topic" aria-labelledby="topic-basics">
-        <span class="week-number" aria-hidden="true">01</span>
-        <h2 class="week-title" id="topic-basics">AI 에이전트와 하네스 기초</h2>
-        <p class="topic-summary">기본 개념과 역할 분담, 도구 사용과 결과 확인을 학습합니다.</p>
-        <div class="topic-resources">
-          <div class="resource-group" role="group" aria-label="기초 한국어 자료">
-            <p class="resource-label">한국어</p>
-            <div class="resource-links">
-              <a href="./week-01/ko/">슬라이드 →</a>
-              <a href="./week-01/ko/companion.html">학습 노트 →</a>
-            </div>
-          </div>
-          <div class="resource-group" role="group" aria-label="Basics English materials" lang="en">
-            <p class="resource-label">English</p>
-            <div class="resource-links">
-              <a href="./week-01/en/">Slides →</a>
-              <a href="./week-01/en/companion.html">Study notes →</a>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="week available topic" aria-labelledby="topic-open-source">
-        <span class="week-number" aria-hidden="true">02</span>
-        <h2 class="week-title" id="topic-open-source">오픈소스 보안 AI 프로젝트 이해</h2>
-        <p class="topic-summary">오픈소스 보안 AI 프로젝트인 CAI와 PentestGPT의 구조를 살펴봅니다.</p>
-        <div class="topic-resources">
-          <div class="resource-group" role="group" aria-label="오픈소스 한국어 자료">
-            <p class="resource-label">한국어</p>
-            <div class="resource-links">
-              <a href="./week-02/ko/">슬라이드 →</a>
-              <a href="./week-02/ko/companion.html">학습 노트 →</a>
-            </div>
-          </div>
-          <div class="resource-group" role="group" aria-label="Open source English materials" lang="en">
-            <p class="resource-label">English</p>
-            <div class="resource-links">
-              <a href="./week-02/en/">Slides →</a>
-              <a href="./week-02/en/companion.html">Study notes →</a>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="week available topic" aria-labelledby="topic-design">
-        <span class="week-number" aria-hidden="true">03</span>
-        <h2 class="week-title" id="topic-design">RedHarness 설계와 팀별 실습 안내</h2>
-        <p class="topic-summary">담당 모듈의 역할과 프로그램 사이에서 주고받는 정보를 정리합니다.</p>
-        <div class="topic-resources">
-          <div class="resource-group" role="group" aria-label="팀별 한국어 설계 과제">
-            <p class="resource-label">한국어 · 설계 과제</p>
-            <div class="resource-links">
-              <a href="./week-02/ko/assignment.html">공통 안내 →</a>
-              <a href="./week-02/ko/assignment/a.html">A팀 과제 →</a>
-              <a href="./week-02/ko/assignment/b.html">B팀 과제 →</a>
-              <a href="./week-02/ko/assignment/oracle-reporter.html">Oracle·Reporter 과제 →</a>
-            </div>
-          </div>
-          <div class="resource-group" role="group" aria-label="Design concepts in English" lang="en">
-            <p class="resource-label">English · Concepts</p>
-            <div class="resource-links">
-              <a href="./week-02/en/">Slides →</a>
-              <a href="./week-02/en/companion.html">Study notes →</a>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="week available topic" aria-labelledby="topic-collaboration">
-        <span class="week-number" aria-hidden="true">04</span>
-        <h2 class="week-title" id="topic-collaboration">개발환경 준비와 공동 개발 방법</h2>
-        <p class="topic-summary">환경 준비부터 작업 기록, GitHub 공유와 작업 이어받기를 안내합니다.</p>
-        <div class="topic-resources">
-          <div class="resource-group" role="group" aria-label="공동 개발 한국어 안내">
-            <p class="resource-label">한국어</p>
-            <div class="resource-links">
-              <a href="./week-03/ko/">공동 개발 시작 안내 →</a>
-            </div>
-          </div>
-          <div class="resource-group" role="group" aria-label="Team development English guide" lang="en">
-            <p class="resource-label">English</p>
-            <div class="resource-links">
-              <a href="./week-03/en/">Team development guide →</a>
-            </div>
-          </div>
-        </div>
-      </article>
+      <a class="week available" href="./topics/basics/">
+        <span class="week-number">01</span>
+        <span class="week-title">AI 에이전트와 하네스 기초</span>
+        <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
+      </a>
+      <a class="week available" href="./topics/open-source/">
+        <span class="week-number">02</span>
+        <span class="week-title">오픈소스 보안 AI 프로젝트 이해</span>
+        <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
+      </a>
+      <a class="week available" href="./topics/design/">
+        <span class="week-number">03</span>
+        <span class="week-title">RedHarness 설계와 팀별 실습 안내</span>
+        <span class="week-meta"><span class="dot"></span><span>자료 보기 · 설계 과제 / Concepts</span></span>
+      </a>
+      <a class="week available" href="./topics/collaboration/">
+        <span class="week-number">04</span>
+        <span class="week-title">개발환경 준비와 공동 개발 방법</span>
+        <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
+      </a>
     </section>
 
     <footer>
