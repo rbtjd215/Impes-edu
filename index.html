@@ -184,6 +184,9 @@
 
     footer p { margin: 0; }
 
+    .week.topic-card { display: flex; flex-direction: column; min-height: 340px; }
+    .topic-summary { display: block; margin: 12px 0 20px; color: var(--muted); font-size: .88rem; line-height: 1.65; }
+    .topic-card .week-meta { margin-top: auto; padding-top: 18px; }
     .archive-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
     .archive-links a { color: var(--muted); text-decoration: none; text-underline-offset: 3px; }
 
@@ -216,24 +219,28 @@
     </header>
 
     <section class="weeks" aria-label="교육 항목별 자료">
-      <a class="week available" href="./topics/basics/">
+      <a class="week available topic-card" href="./topics/basics/">
         <span class="week-number">01</span>
         <span class="week-title">AI 에이전트와 하네스 기초</span>
+        <span class="topic-summary">AI 에이전트와 하네스의 기본 개념, 역할 분담, 도구 사용과 결과 확인을 학습합니다.</span>
         <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
       </a>
-      <a class="week available" href="./topics/open-source/">
+      <a class="week available topic-card" href="./topics/open-source/">
         <span class="week-number">02</span>
         <span class="week-title">오픈소스 보안 AI 프로젝트 이해</span>
+        <span class="topic-summary">오픈소스 보안 AI 프로젝트인 CAI와 PentestGPT를 살펴보며 판단·실행·검증·기록의 역할을 학습합니다.</span>
         <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
       </a>
-      <a class="week available" href="./topics/collaboration/">
+      <a class="week available topic-card" href="./topics/collaboration/">
         <span class="week-number">03</span>
         <span class="week-title">개발환경 준비와 공동 개발 방법</span>
+        <span class="topic-summary">개발환경 준비부터 작업 시작, 기록, GitHub 공유와 작업 이어받기까지 순서대로 확인합니다.</span>
         <span class="week-meta"><span class="dot"></span><span>자료 보기 · 한국어 / English</span></span>
       </a>
-      <a class="week available" href="./topics/design/">
+      <a class="week available topic-card" href="./topics/design/">
         <span class="week-number">04</span>
         <span class="week-title">RedHarness 설계와 팀별 실습 안내</span>
+        <span class="topic-summary">프로그램 사이에서 주고받는 정보와 팀별 역할을 정리하고, 담당 모듈의 설계 과제를 확인합니다.</span>
         <span class="week-meta"><span class="dot"></span><span>자료 보기 · 설계 과제 / Concepts</span></span>
       </a>
     </section>
