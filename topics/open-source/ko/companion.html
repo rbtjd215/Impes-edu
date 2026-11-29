@@ -1,10 +1,15 @@
+---
+layout: null
+redirect_from:
+  - /week-02/ko/companion.html
+---
 <!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08070a">
-  <title>2주차 한국어 스터디 노트 · RedHarness</title>
+  <title>보안 하네스 설계 학습 노트 · RedHarness</title>
   <style>
     :root{color-scheme:dark;--bg:#08070a;--surface:#17131b;--surface2:#111015;--line:#34303a;--fg:#eceaee;--muted:#bcb6c1;--red:#ff4d67;--green:#61d095}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 90% 0,rgba(221,42,69,.16),transparent 33rem),var(--bg);color:var(--fg);font:17px/1.75 system-ui,"Segoe UI","Noto Sans KR",sans-serif;word-break:keep-all}
@@ -17,13 +22,13 @@
 </head>
 <body>
   <main class="shell">
-    <nav aria-label="2주차 자료"><a href="../">← 2주차 자료</a><a href="./">한국어 슬라이드</a><a href="../en/companion.html" lang="en">English notes</a><a href="../../">교육 홈</a></nav>
-    <p class="eyebrow">REDHARNESS · WEEK 02 · STUDENT COMPANION</p>
+    <nav aria-label="설계 사례 자료"><a href="../hub.html">← 설계 사례 자료</a><a href="index.html">한국어 슬라이드</a><a href="../en/companion.html" lang="en">English notes</a><a href="../../../index.html">교육 홈</a></nav>
+    <p class="eyebrow">REDHARNESS · DESIGN CASES · STUDENT COMPANION</p>
     <h1>기존 하네스로 배우는<br>RedHarness 설계</h1>
-    <p class="lead">2주차 한국어 슬라이드를 혼자 복습하기 위한 설명 자료입니다. CAI와 PentestGPT의 한 실행을 다시 따라가고, 그 구조를 앞으로 만들 RedHarness의 역할과 자료에 연결합니다.</p>
+    <p class="lead">보안 하네스 설계 한국어 슬라이드를 혼자 복습하기 위한 설명 자료입니다. CAI와 PentestGPT의 한 실행을 다시 따라가고, 그 구조를 앞으로 만들 RedHarness의 역할과 자료에 연결합니다.</p>
 
     <div class="toc" aria-label="목차">
-      <a href="#goals">복습 목표</a><a href="#scope">이번 주의 범위</a>
+      <a href="#goals">복습 목표</a><a href="#scope">이 자료의 학습 범위</a>
       <a href="#three-layers">먼저 구분할 세 가지</a><a href="#cai">CAI의 한 실행</a>
       <a href="#pentestgpt">PentestGPT의 한 실행</a><a href="#compare">두 구조 비교</a>
       <a href="#redharness">RedHarness에 연결하기</a><a href="#project">미래 프로젝트 자료</a>
@@ -40,8 +45,8 @@
       <li>개발을 돕는 AI에게 기준·작업·범위·확인 방법을 포함해 요청합니다.</li>
     </ol>
 
-    <h2 id="scope">이번 주의 범위</h2>
-    <p>2주차에는 공식 구조 문서와 수업용 가상 사례만 읽습니다. Claude, API, 코드, 보안 도구를 직접 실행하거나 설치하지 않습니다.</p>
+    <h2 id="scope">이 자료의 학습 범위</h2>
+    <p>설계 사례 학습에서는 공식 구조 문서와 수업용 가상 사례만 읽습니다. Claude, API, 코드, 보안 도구를 직접 실행하거나 설치하지 않습니다.</p>
     <p><code>RH-CASE-01</code>은 허가된 로컬 로그인 연습 문제를 나타내는 수업용 가상 사례 ID입니다. 아래 입력과 관찰은 CAI 또는 PentestGPT가 실제로 이 사례를 실행한 결과가 아닙니다.</p>
     <blockquote>목표 입력 → 행동 제안 → 허용 확인 → 도구 실행 → 실제 관찰 → 판정과 기록</blockquote>
     <p>이 순서를 따라가면 AI가 말한 것과 프로그램이 실제로 수행한 일을 구분할 수 있습니다.</p>
@@ -130,13 +135,13 @@
   → 허용된 Tool 실행
   → 실제 관찰 저장
   → 근거가 부족하면 반복, 충분하면 Oracle로 전달</pre>
-    <p>관찰 해석과 다음 행동 제안은 AI가 맡을 후보이고, 범위·한도 검사와 도구 호출은 일반 코드가 관리할 수 있습니다. 반복 횟수와 종료 조건은 3주차 이후 공통 계약과 mock으로 확인합니다.</p>
+    <p>관찰 해석과 다음 행동 제안은 AI가 맡을 후보이고, 범위·한도 검사와 도구 호출은 일반 코드가 관리할 수 있습니다. 반복 횟수와 종료 조건은 모의 연결 단계에서 공통 계약과 mock으로 확인합니다.</p>
 
     <h3>역할 수와 비용</h3>
-    <p>Agent를 추가하면 전문 역할을 나눌 수 있지만 호출 횟수와 인계할 정보도 늘 수 있습니다. 같은 입력으로 성공 근거, 토큰, 도구 호출 횟수, 실행 시간과 실패 기록을 함께 비교해야 합니다. 2주차에는 사람의 담당 파트만 정하며 AI Agent 수는 확정하지 않습니다.</p>
+    <p>Agent를 추가하면 전문 역할을 나눌 수 있지만 호출 횟수와 인계할 정보도 늘 수 있습니다. 같은 입력으로 성공 근거, 토큰, 도구 호출 횟수, 실행 시간과 실패 기록을 함께 비교해야 합니다. 설계 사례 학습에서는 사람의 담당 파트만 정하며 AI Agent 수는 확정하지 않습니다.</p>
 
     <h2 id="project">미래 RedHarness 프로젝트에 필요한 자료</h2>
-    <p>아래는 앞으로 만들 개발 프로젝트의 <strong>제안 구조</strong>입니다. 실제 이름과 배치는 3주차 공통 계약과 기술 선택 뒤 정합니다.</p>
+    <p>아래는 앞으로 만들 개발 프로젝트의 <strong>제안 구조</strong>입니다. 실제 이름과 배치는 모의 연결 단계의 공통 계약과 기술 선택 뒤 정합니다.</p>
     <pre>redharness/
 ├─ README.md
 ├─ AGENTS.md
@@ -201,16 +206,16 @@
       <li>AI 작업 요청의 네 항목은 무엇인가요?</li>
     </ol>
 
-    <h2>과제와 3주차 준비</h2>
-    <p>2주차 첫 과제는 수업에서 배정받은 담당 파트의 하네스 구성을 한 페이지로 제안하는 활동입니다. 구현이나 설치, AI Agent 수 확정은 요구하지 않습니다.</p>
+    <h2>과제와 모의 연결 준비</h2>
+    <p>파트별 설계 과제는 수업에서 배정받은 담당 파트의 하네스 구성을 한 페이지로 제안하는 활동입니다. 구현이나 설치, AI Agent 수 확정은 요구하지 않습니다.</p>
     <ol>
       <li>담당 파트의 책임</li>
       <li><code>RH-CASE-01</code>에서 받을 입력과 돌려줄 결과</li>
       <li>AI 판단이 필요한 후보와 코드가 맡을 규칙·종료 조건</li>
       <li>CAI 또는 PentestGPT에서 참고할 구조와 필요한 자료</li>
-      <li>3주차 mock에서 확인할 항목과 아직 모르는 점</li>
+      <li>모의 연결에서 확인할 항목과 아직 모르는 점</li>
     </ol>
-    <div class="box"><p><strong>정확한 공식 읽을 위치, 제출 위치와 마감은 검수된 과제지에서 안내합니다.</strong> 과제지는 아직 배포되지 않았습니다. 개인의 제안은 3주차 공통 계약을 검토하기 위한 질문이며, 제출만으로 팀의 최종 설계가 확정되지는 않습니다.</p></div>
+    <div class="box"><p><strong>정확한 공식 읽을 위치, 제출 위치와 마감은 검수된 과제지에서 안내합니다.</strong> 과제지는 아직 배포되지 않았습니다. 개인의 제안은 모의 연결 단계의 공통 계약을 검토하기 위한 질문이며, 제출만으로 팀의 최종 설계가 확정되지는 않습니다.</p></div>
 
     <h2>참고한 공식 자료</h2>
     <ul class="source-list">
@@ -220,7 +225,7 @@
       <li><a href="https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/README.md" target="_blank" rel="noopener">PentestGPT Agent README</a></li>
     </ul>
     <p class="small">위 링크는 2026-09-21에 확인한 기준 커밋을 가리킵니다. CAI 보관본과 PentestGPT의 현재 자율 실행 구조를 학습 자료로 사용했습니다. RedHarness가 어느 프로젝트의 코드를 재사용할지는 실제 실행과 라이선스 검토 뒤 별도로 결정합니다.</p>
-    <p><a class="button" href="./">한국어 슬라이드로 돌아가기 ↑</a></p>
+    <p><a class="button" href="index.html">한국어 슬라이드로 돌아가기 ↑</a></p>
   </main>
 </body>
 </html>

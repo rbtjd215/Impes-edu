@@ -1,10 +1,15 @@
+---
+layout: null
+redirect_from:
+  - /week-01/en/
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08070a">
-  <title>RedHarness · Week 1 — AI Agents and Harness Engineering</title>
+  <title>RedHarness · AI Agents and Harness Engineering</title>
   <style>
     @import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap");
     :root{--bg:#08070a;--surface:#121016;--surface2:#17131b;--line:#2b2733;--line2:#1f1c26;--fg:#eceaee;--muted:#a8a2b0;--red:#dd2a45;--red2:#ff4d67;--green:#61d095;--amber:#f3b85b;--head:"Chakra Petch","Inter",sans-serif;--mono:"JetBrains Mono",Consolas,monospace;--body:"Inter","Segoe UI",sans-serif}
@@ -45,11 +50,11 @@
   <div class="glow"></div>
   <header class="topbar">
     <div class="brand">IMPES<i>.</i> REDHARNESS</div>
-    <div class="topmeta"><a class="lang-link" href="../../">Home</a><a class="lang-link hub-link" href="../">Week 1 materials</a><a class="lang-link" href="../ko/" lang="ko">한국어</a><span id="sectionLabel">OPENING</span><strong id="pageCount">01 / 35</strong></div>
+    <div class="topmeta"><a class="lang-link" href="../../../index.html">Home</a><a class="lang-link hub-link" href="../hub.html">Foundations materials</a><a class="lang-link" href="../ko/index.html" lang="ko">한국어</a><span id="sectionLabel">OPENING</span><strong id="pageCount">01 / 35</strong></div>
   </header>
   <main id="deck">
     <section class="slide active center" data-section="OPENING">
-      <div class="eyebrow">WEEK 01 · 2026.09.14</div><h1>AI Agents &amp;<br><span class="accent">Harness Engineering</span></h1><div class="rule"></div>
+      <div class="eyebrow">AGENTS &amp; HARNESSES · 2026.09.14</div><h1>AI Agents &amp;<br><span class="accent">Harness Engineering</span></h1><div class="rule"></div>
       <p class="lead">Move beyond asking AI a single question. Design a system that carries a goal through to completion and verifies the result.</p><p class="kicker">REDHARNESS · 90 MINUTES · CONCEPT SESSION</p>
     </section>
     <section class="slide" data-section="OPENING">
@@ -74,8 +79,8 @@
     </section>
     <section class="slide" data-section="CLUB">
       <div class="eyebrow">HOW WE LEARN</div><h2>Monday 17:30 · A 90-minute rhythm</h2>
-      <div class="grid4"><div class="card"><div class="big-num">15</div><h3>Connect</h3><p>Link the previous result to today's goal.</p></div><div class="card"><div class="big-num">25</div><h3>Learn</h3><p>Understand the new terms and structure.</p></div><div class="card"><div class="big-num">40</div><h3>Build &amp; test</h3><p>In later weeks, implement and run it.</p></div><div class="card"><div class="big-num">10</div><h3>Evidence</h3><p>Record success, failure, and next action.</p></div></div>
-      <p class="kicker">Weeks 1–2 use no Claude or API execution. From Week 3, each result becomes part of the real project.</p>
+      <div class="grid4"><div class="card"><div class="big-num">15</div><h3>Connect</h3><p>Link the previous result to today's goal.</p></div><div class="card"><div class="big-num">25</div><h3>Learn</h3><p>Understand the new terms and structure.</p></div><div class="card"><div class="big-num">40</div><h3>Build &amp; test</h3><p>In the practice and implementation stages, implement and run it.</p></div><div class="card"><div class="big-num">10</div><h3>Evidence</h3><p>Record success, failure, and next action.</p></div></div>
+      <p class="kicker">Foundational concepts and design cases use no Claude or API execution. From mock integration onward, each result becomes part of the real project.</p>
     </section>
     <section class="slide" data-section="TERMS">
       <div class="eyebrow">WORDS BEFORE TECHNOLOGY</div><h2>Turn unfamiliar terms into <span class="accent">human roles</span></h2>
@@ -84,7 +89,7 @@
     <section class="slide" data-section="TERMS">
       <div class="eyebrow">SEMESTER CASE · RH-CASE-01</div><h2>Today's case continues into the <span class="accent">final report</span></h2>
       <div class="scene"><div class="scene-item"><span class="scene-icon">📨</span><b>Task input</b><p>An approved local login task and completion condition.</p></div><div class="scene-arrow">→</div><div class="scene-item"><span class="scene-icon">🚦</span><b>Dispatcher</b><p>Selects the matching specialist module.</p></div><div class="scene-arrow">→</div><div class="scene-item"><span class="scene-icon">🛠️</span><b>Specialist</b><p>Observes responses with a class account and approved tool.</p></div><div class="scene-arrow">→</div><div class="scene-item"><span class="scene-icon">🔎</span><b>Oracle</b><p>Checks for the completion string in the real response.</p></div><div class="scene-arrow">→</div><div class="scene-item"><span class="scene-icon">📝</span><b>Reporter</b><p>Records status, evidence, errors, and next action.</p></div></div>
-      <p class="explain"><strong>In Weeks 1–2 we study this map and static examples without Claude.</strong> From Week 3, we add one layer at a time: baseline execution, contract, real tools, verdicts, and integration.</p>
+      <p class="explain"><strong>In the foundational concepts and design cases, we study this map and static examples without Claude.</strong> From mock integration onward, we add one layer at a time: baseline execution, contract, real tools, verdicts, and integration.</p>
     </section>
     <section class="slide" data-section="FOUNDATION">
       <div class="eyebrow">FOUNDATION · LLM</div><h2>What is an LLM?</h2>
@@ -234,8 +239,8 @@ Tell me the result and I will explain the next step.</pre></div><p class="explai
       <div class="callout"><span class="tag">DO NOT CONFUSE</span><p>A long explanation is not automatically good evidence. We need originals and reproduction steps that another person can check.</p></div>
     </section>
     <section class="slide" data-section="REDHARNESS">
-      <div class="eyebrow">AI USE · LEARNING PATH</div><h2>Freedom to use AI grows <span class="accent">from Week 3</span></h2>
-      <div class="grid4"><div class="card"><div class="num">WEEKS 1–2</div><h3>Understand the baseline</h3><p>Find structure and evidence in prepared input, responses, and logs—without Claude.</p></div><div class="card"><div class="num">WEEK 3</div><h3>Run the baseline</h3><p>Reproduce the happy path with identical input and verified starter material.</p></div><div class="card"><div class="num">REMOTE + WEEK 4</div><h3>Change one part</h3><p>Modify one marked area, then design a team strategy within the shared contract.</p></div><div class="card"><div class="num">WEEK 5+</div><h3>Implement independently</h3><p>Choose prompts and internal implementation, then explain them using run results.</p></div></div>
+      <div class="eyebrow">AI USE · LEARNING PATH</div><h2>Freedom to use AI grows <span class="accent">in the practice stages</span></h2>
+      <div class="grid4"><div class="card"><div class="num">CONCEPTS &amp; CASES</div><h3>Understand the baseline</h3><p>Find structure and evidence in prepared input, responses, and logs—without Claude.</p></div><div class="card"><div class="num">MOCK INTEGRATION</div><h3>Run the baseline</h3><p>Reproduce the happy path with identical input and verified starter material.</p></div><div class="card"><div class="num">STRATEGY DESIGN</div><h3>Change one part</h3><p>Modify one marked area, then design a team strategy within the shared contract.</p></div><div class="card"><div class="num">INDEPENDENT BUILD</div><h3>Implement independently</h3><p>Choose prompts and internal implementation, then explain them using run results.</p></div></div>
       <div class="callout"><span class="tag">ALWAYS FIXED</span><p>Input/output format, allowed scope, execution limits, and success evidence remain shared at every stage.</p></div>
     </section>
     <section class="slide" data-section="SAFETY">
@@ -246,16 +251,16 @@ Tell me the result and I will explain the next step.</pre></div><p class="explai
     <section class="slide" data-section="PREVIEW">
       <div class="eyebrow">SECURITY TEASER</div><h2>Vulnerabilities often begin with a <span class="accent">broken assumption</span></h2>
       <div class="grid3"><div class="card"><h3>Trusting input</h3><p>Assuming user input is safe can create injection vulnerabilities.</p></div><div class="card"><h3>Trusting access</h3><p>Assuming that knowing an address grants permission can break access control.</p></div><div class="card"><h3>Trusting output</h3><p>Putting external data directly on a page may allow scripts to execute.</p></div></div>
-      <p class="lead">From next week, we will see how an agent observes these issues with tools and how a harness safely limits that work.</p>
+      <p class="lead">In the design cases, we will see how an agent observes these issues with tools and how a harness safely limits that work.</p>
     </section>
     <section class="slide" data-section="WRAP-UP">
       <div class="eyebrow">THREE SENTENCES</div><h2>Leave today with these three sentences</h2>
       <ul class="checklist"><li>An <strong>LLM</strong> generates output; an <strong>agent</strong> uses tools and repeatedly tracks a goal.</li><li>A <strong>harness</strong> connects the goal, context, tools, state, verification, and stop conditions.</li><li>Even with the same AI, <strong>the designed process and evidence</strong> change quality, safety, and cost.</li></ul>
     </section>
     <section class="slide" data-section="WRAP-UP">
-      <div class="eyebrow">AFTER CLASS</div><h2>A short preparation for next week</h2>
+      <div class="eyebrow">AFTER CLASS</div><h2>A short preparation for the design cases</h2>
       <div class="grid3"><div class="card"><div class="num">01</div><h3>Observe request &amp; response</h3><p>In a static example, mark the target, supplied values, result, and apparent success evidence.</p></div><div class="card"><div class="num">02</div><h3>Fill prompt gaps</h3><p>Find what is missing from a vague request: role, goal, constraints, and done condition.</p></div><div class="card"><div class="num">03</div><h3>Interests &amp; work style</h3><p>List preferred modules, vulnerability areas, and tasks. The president assigns roles for difficulty and balance.</p></div></div>
-      <div class="callout"><span class="tag">NEXT</span><p>Weeks 1–2 remain foundational. In Week 3 we run the shared baseline, then move toward team-specific designs.</p></div>
+      <div class="callout"><span class="tag">NEXT</span><p>After foundational concepts and design cases, we run the shared baseline during mock integration, then move toward team-specific designs.</p></div>
     </section>
   </main>
   <footer class="footer">
@@ -276,8 +281,8 @@ Tell me the result and I will explain the next step.</pre></div><p class="explai
         current=clamp(index);
         slides.forEach(function(slide,i){var active=i===current;slide.classList.toggle("active",active);slide.setAttribute("aria-hidden",active?"false":"true");});
         var shown=String(current+1).padStart(2,"0"),total=String(slides.length).padStart(2,"0");
-        pageCount.textContent=shown+" / "+total;sectionLabel.textContent=slides[current].dataset.section||"WEEK 01";
-        progress.style.width=((current+1)/slides.length*100)+"%";document.title="RedHarness · Week 1 · "+shown+" / "+total;
+        pageCount.textContent=shown+" / "+total;sectionLabel.textContent=slides[current].dataset.section||"FOUNDATIONS";
+        progress.style.width=((current+1)/slides.length*100)+"%";document.title="RedHarness · AI Agents & Harnesses · "+shown+" / "+total;
         if(updateHash&&location.hash!=="#"+(current+1)){history.replaceState(null,"","#"+(current+1));}
       }
       function next(){show(current+1,true);}function prev(){show(current-1,true);}

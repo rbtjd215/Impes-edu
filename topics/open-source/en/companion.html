@@ -1,10 +1,15 @@
+---
+layout: null
+redirect_from:
+  - /week-02/en/companion.html
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08070a">
-  <title>Week 2 English Study Notes · RedHarness</title>
+  <title>Security Harness Design Study Notes · RedHarness</title>
   <style>
     :root{color-scheme:dark;--bg:#08070a;--surface:#17131b;--surface2:#111015;--line:#34303a;--fg:#eceaee;--muted:#bcb6c1;--red:#ff4d67;--green:#61d095}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 90% 0,rgba(221,42,69,.16),transparent 33rem),var(--bg);color:var(--fg);font:17px/1.72 system-ui,"Segoe UI",sans-serif} .shell{width:min(900px,calc(100% - 36px));margin:auto;padding:35px 0 80px}nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}nav a,.button{display:inline-block;border:1px solid var(--line);padding:8px 13px;color:var(--fg);text-decoration:none}a{color:#ffa6b3}a:hover,a:focus-visible{color:#fff;border-color:var(--red)}
@@ -16,13 +21,13 @@
 </head>
 <body>
   <main class="shell">
-    <nav aria-label="Week 2 materials"><a href="../">← Week 2 hub</a><a href="./">English slides</a><a href="../ko/companion.html" lang="ko">한국어 노트</a><a href="../../">Education home</a></nav>
-    <p class="eyebrow">REDHARNESS · WEEK 02 · STUDENT COMPANION</p>
+    <nav aria-label="Design case materials"><a href="../hub.html">← Design case materials</a><a href="index.html">English slides</a><a href="../ko/companion.html" lang="ko">한국어 노트</a><a href="../../../index.html">Education home</a></nav>
+    <p class="eyebrow">REDHARNESS · DESIGN CASES · STUDENT COMPANION</p>
     <h1>Learning RedHarness Design<br>from Existing Harnesses</h1>
     <p class="lead">Review one run through CAI and PentestGPT, then connect those structures to the roles and project materials we may use for RedHarness.</p>
 
     <div class="toc" aria-label="Contents">
-      <a href="#goals">Learning goals</a><a href="#scope">Scope for Week 2</a>
+      <a href="#goals">Learning goals</a><a href="#scope">Scope of this Guide</a>
       <a href="#three-layers">Three layers to separate</a><a href="#cai">One run through CAI</a>
       <a href="#pentestgpt">One run through PentestGPT</a><a href="#compare">Comparing the structures</a>
       <a href="#redharness">Connecting to RedHarness</a><a href="#project">Future project materials</a>
@@ -39,8 +44,8 @@
       <li>Give a coding AI the reference, task, scope, and verification method for a piece of work.</li>
     </ol>
 
-    <h2 id="scope">Scope for Week 2</h2>
-    <p>In Week 2, we only read official structure documents and a fictional classroom case. We do not run or install Claude, APIs, code, or security tools.</p>
+    <h2 id="scope">Scope of this Guide</h2>
+    <p>In the design cases, we only read official structure documents and a fictional classroom case. We do not run or install Claude, APIs, code, or security tools.</p>
     <p><code>RH-CASE-01</code> is the fictional case ID for an authorized local login exercise. The inputs and observations below are not results from CAI or PentestGPT running this case.</p>
     <blockquote>Goal input → action proposal → permission check → tool execution → actual observation → verdict and record</blockquote>
     <p>Following this sequence helps us separate what the AI said from what the program actually did.</p>
@@ -129,13 +134,13 @@
   → Approved Tool runs
   → Actual observation is saved
   → Repeat if evidence is insufficient, otherwise send to Oracle</pre>
-    <p>Observation interpretation and action proposals are candidates for AI work. Deterministic code can manage scope checks, limits, and tool calls. We will test the exact loop limit and stop condition with a shared contract and mocks starting in Week 3.</p>
+    <p>Observation interpretation and action proposals are candidates for AI work. Deterministic code can manage scope checks, limits, and tool calls. We will test the exact loop limit and stop condition with a shared contract and mocks during mock integration.</p>
 
     <h3>Role count and cost</h3>
-    <p>Adding an Agent may separate specialized responsibilities, but it can also add model calls and handoff context. Compare designs with the same input and inspect evidence, tokens, tool calls, execution time, and failure records. In Week 2, we assign human project responsibilities. We do not set the final number of AI Agents.</p>
+    <p>Adding an Agent may separate specialized responsibilities, but it can also add model calls and handoff context. Compare designs with the same input and inspect evidence, tokens, tool calls, execution time, and failure records. In the design cases, we assign human project responsibilities. We do not set the final number of AI Agents.</p>
 
     <h2 id="project">Materials for a future RedHarness project</h2>
-    <p>The following tree is a <strong>proposed structure</strong> for the development project we will build. We will decide the actual names and locations after choosing the shared contract and technology in Week 3.</p>
+    <p>The following tree is a <strong>proposed structure</strong> for the development project we will build. We will decide the actual names and locations after choosing the shared contract and technology during mock integration.</p>
     <pre>redharness/
 ├─ README.md
 ├─ AGENTS.md
@@ -200,16 +205,16 @@
       <li>What four parts should an AI work request contain?</li>
     </ol>
 
-    <h2>Assignment and preparation for Week 3</h2>
-    <p>The first Week 2 assignment asks you to propose the harness structure for your assigned part on one page. It does not require implementation, installation, or a final decision about the number of AI Agents.</p>
+    <h2>Assignment and Preparation for Mock Integration</h2>
+    <p>The part-specific design assignment asks you to propose the harness structure for your assigned part on one page. It does not require implementation, installation, or a final decision about the number of AI Agents.</p>
     <ol>
       <li>Responsibility of your assigned part</li>
       <li>Input it receives and result it returns for <code>RH-CASE-01</code></li>
       <li>Candidate AI decisions and deterministic rules or stop conditions</li>
       <li>One relevant structure from CAI or PentestGPT and the materials your part needs</li>
-      <li>One check for the Week 3 mock and anything you still do not understand</li>
+      <li>One check for mock integration and anything you still do not understand</li>
     </ol>
-    <div class="box"><p><strong>The reviewed assignment sheet will provide the exact official reading sections, submission location, and deadline.</strong> The assignment sheet has not been published yet. Your proposal will provide questions for the Week 3 shared contract. Submitting it does not finalize the team's design.</p></div>
+    <div class="box"><p><strong>The reviewed assignment sheet will provide the exact official reading sections, submission location, and deadline.</strong> The assignment sheet has not been published yet. Your proposal will provide questions for the shared contract during mock integration. Submitting it does not finalize the team's design.</p></div>
 
     <h2>Official materials used</h2>
     <ul class="source-list">
@@ -219,7 +224,7 @@
       <li><a href="https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/README.md" target="_blank" rel="noopener">PentestGPT Agent README</a></li>
     </ul>
     <p class="small">The links point to commits reviewed on 2026-09-21. The class uses archived CAI material and the current autonomous PentestGPT structure as learning references. We will decide whether RedHarness should reuse code from either project only after checking execution and licensing.</p>
-    <p><a class="button" href="./">Back to the English slides ↑</a></p>
+    <p><a class="button" href="index.html">Back to the English slides ↑</a></p>
   </main>
 </body>
 </html>

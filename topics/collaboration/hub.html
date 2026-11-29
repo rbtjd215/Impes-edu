@@ -1,9 +1,14 @@
+---
+layout: null
+redirect_from:
+  - /week-03/
+---
 <!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08070a">
-<meta name="description" content="RedHarness 3주차 공동 개발 환경 구축·작업·인계를 위한 한국어·영어 자율 학습 안내">
-<title>RedHarness · 3주차 자료</title>
+<meta name="description" content="RedHarness 공동 개발 환경 구축·작업·인계를 위한 한국어·영어 자율 학습 안내">
+<title>RedHarness · 공동 개발 시작 안내</title>
 <style>
     :root{color-scheme:dark;--bg:#08070a;--surface:#121016;--line:#2b2733;--fg:#eceaee;--muted:#a8a2b0;--red:#dd2a45;--red2:#ff4d67;--green:#61d095;--head:"Chakra Petch","Noto Sans KR",sans-serif;--body:"Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
     *{box-sizing:border-box}html{min-width:320px}body{min-height:100vh;margin:0;color:var(--fg);font:16px/1.6 var(--body);background:radial-gradient(circle at 84% -12%,rgba(221,42,69,.17),transparent 34rem),linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px),var(--bg);background-size:auto,48px 48px,48px 48px,auto}a{color:inherit}.shell{width:min(1200px,calc(100% - 36px));margin:0 auto;padding:42px 0 72px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line)}.brand{font:700 18px var(--head);letter-spacing:.07em}.brand i{font-style:normal;color:var(--red)}.top a{text-decoration:none;color:var(--muted);font-size:.9rem}.top a:hover,.top a:focus-visible{color:var(--fg)}
@@ -16,8 +21,8 @@
 </head>
 <body>
 <main class="shell">
-<div class="top"><div class="brand">IMPES<i>.</i> REDHARNESS</div><a href="../">← 교육 홈 / Education home</a></div>
-<p class="eyebrow">WEEK 03 · SELF-STUDY GUIDE</p>
+<div class="top"><div class="brand">IMPES<i>.</i> REDHARNESS</div><a href="../../index.html">← 교육 홈 / Education home</a></div>
+<p class="eyebrow">TEAM DEVELOPMENT · SELF-STUDY GUIDE</p>
 <div class="heading"><div><h1>혼자 준비하는 RedHarness 공동 개발<span class="title-en" lang="en">Getting Started with RedHarness Team Development</span></h1><p class="intro">환경 구축부터 자기 파트의 첫 작업·검증·기록·인계까지, 현재 단계에 맞춰 따라 하는 참고자료입니다.<span class="intro-en" lang="en">Follow the guide at your own pace, from setup to your first team task, tests, records, and handoff.</span></p></div><div class="date">자율 학습 · SELF-PACED</div></div>
 <div class="status-grid" aria-label="자료 안내 / About these materials">
 <div class="status-item ready"><span class="label">형태 / <span lang="en">Format</span></span><strong>자율 학습 문서 / <span lang="en">Self-study guide</span></strong></div>
@@ -28,12 +33,12 @@
 <div class="languages">
 <section class="panel" aria-labelledby="ko-heading">
 <div class="panel-head"><h2 id="ko-heading">한국어 자료</h2><span class="availability">● 공개됨</span></div>
-<a class="resource" href="ko/"><span><strong>공동 개발 시작 안내</strong><small>10절 · 설치·프로젝트 연결·파트 시작·기록·PR·이어받기</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="resource" href="ko/index.html"><span><strong>공동 개발 시작 안내</strong><small>10절 · 설치·프로젝트 연결·파트 시작·기록·PR·이어받기</small></span><span class="arrow" aria-hidden="true">→</span></a>
 <p class="panel-note">처음이면 01절부터 읽으세요. 환경 구축 뒤에는 작업 시작·마무리·업로드에 필요한 절을 찾아 사용합니다.</p>
 </section>
 <section class="panel" aria-labelledby="en-heading" lang="en">
 <div class="panel-head"><h2 id="en-heading">English materials</h2><span class="availability">● Available</span></div>
-<a class="resource" href="en/"><span><strong>Team development guide</strong><small>10 sections · Setup, project connection, team tasks, records, PRs, and resuming work</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="resource" href="en/index.html"><span><strong>Team development guide</strong><small>10 sections · Setup, project connection, team tasks, records, PRs, and resuming work</small></span><span class="arrow" aria-hidden="true">→</span></a>
 <p class="panel-note">Start with section 01 if you are new. After setup, return to the sections you need when starting, wrapping up, or uploading work.</p>
 </section>
 </div>
@@ -44,15 +49,15 @@
 <p lang="en">A handles authentication bypass, B handles XSS, and Oracle/Reporter is one team responsible for verdicts and records. Read the guide, check your environment, and review your plan or existing implementation with Codex. Your team chooses the smallest useful adoption step.</p>
 <a class="resource" href="https://github.com/rbtjd215/Impes_RedHarness/blob/main/03_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/00_%EA%B3%B5%ED%86%B5/%EA%B3%B5%EB%8F%99_%EA%B0%9C%EB%B0%9C_%EC%82%AC%EC%9A%A9_%EC%95%88%EB%82%B4.md"><span><strong>공동 개발 사용 안내 / Collaboration guide</strong><small>환경 준비·파트 시작·작업·검증·기록·공유 안내 / Setup, team tasks, checks, records, and sharing</small></span><span class="arrow" aria-hidden="true">→</span></a>
 </section>
-<div class="section-label">WEEK 03 · ASSIGNMENT</div>
+<div class="section-label">TEAM DEVELOPMENT · ASSIGNMENT</div>
 <section class="assignment" id="W03-ASSIGNMENT" aria-labelledby="assignment-title">
 <p class="eyebrow">공통 과제 · COMMON ASSIGNMENT</p>
-<h2 id="assignment-title">3주차 과제 · 공동 개발 시작하기<br><span lang="en">Week 3 assignment · Start team development</span></h2>
+<h2 id="assignment-title">공동 개발 실습 과제 · 개발 시작하기<br><span lang="en">Team development assignment · Start development</span></h2>
 <p>공동 개발 안내를 따라 환경 준비·계획서 검토·작은 작업·기록·새 채팅에서 이어받기를 진행해주세요. 마지막에는 Codex가 작성한 제출 보고서(<code>.md</code>)를 확인해 제출해주세요. 마지막 작업 채팅의 공유 링크는 사용할 수 있는 경우 보고서에 첨부해주세요.</p>
 <p lang="en">Follow the guide through setup, plan review, a small task, records, and resuming in a new chat. At the end, check and submit the Markdown report generated by Codex. Include the final work-chat sharing link in the report if sharing is available.</p>
 <p class="status-note"><strong>제출처: 동아리장 개인 카카오톡. 기한: 10월 24일이 끝나는 밤, 2026년 10월 25일 00:00(한국시간, KST).</strong><br><strong lang="en">Submit to the club president via a personal KakaoTalk message by the end of October 24: October 25, 2026, 00:00 KST (UTC+09:00).</strong><br>보고서와 채팅 링크는 공개 개발 저장소에 올리지 않습니다.<span lang="en"> Keep the report and chat link outside the public development repository.</span></p>
-<a class="assignment-all" href="ko/#W03-SUBMIT">진행 방법·제출 요청문 → 교육자료 마지막 절</a><br>
-<a class="assignment-all" href="en/#W03-SUBMIT" lang="en">Steps and submission request → final section of the guide</a>
+<a class="assignment-all" href="ko/index.html#W03-SUBMIT">진행 방법·제출 요청문 → 교육자료 마지막 절</a><br>
+<a class="assignment-all" href="en/index.html#W03-SUBMIT" lang="en">Steps and submission request → final section of the guide</a>
 </section>
 <footer class="footer"><p>RedHarness · 2026-2</p><p>현재 저장소 규칙과 실제 결과를 확인하며 진행하세요.<br><span lang="en">Follow the current repository rules and check actual results.</span></p></footer>
 </main>

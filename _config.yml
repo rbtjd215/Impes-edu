@@ -1,0 +1,15 @@
+title: IMPES RedHarness 교육자료
+url: https://rbtjd215.github.io
+baseurl: /Impes-edu
+plugins:
+  - jekyll-redirect-from
+redirect_from:
+  json: false
+exclude:
+  - AGENTS.md
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: null

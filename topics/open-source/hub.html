@@ -1,11 +1,16 @@
+---
+layout: null
+redirect_from:
+  - /week-02/
+---
 <!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08070a">
-  <meta name="description" content="RedHarness 2주차 한국어·영어 교육자료">
-  <title>RedHarness · 2주차 자료</title>
+  <meta name="description" content="RedHarness 오픈소스 보안 AI 프로젝트 한국어·영어 교육자료">
+  <title>RedHarness · 오픈소스 보안 AI 프로젝트 학습자료</title>
   <style>
     :root{color-scheme:dark;--bg:#08070a;--surface:#121016;--line:#2b2733;--fg:#eceaee;--muted:#a8a2b0;--red:#dd2a45;--red2:#ff4d67;--green:#61d095;--head:"Chakra Petch","Noto Sans KR",sans-serif;--body:"Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
     *{box-sizing:border-box}html{min-width:320px}body{min-height:100vh;margin:0;color:var(--fg);font:16px/1.6 var(--body);background:radial-gradient(circle at 84% -12%,rgba(221,42,69,.17),transparent 34rem),linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px),var(--bg);background-size:auto,48px 48px,48px 48px,auto}a{color:inherit}.shell{width:min(1200px,calc(100% - 36px));margin:0 auto;padding:42px 0 72px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line)}.brand{font:700 18px var(--head);letter-spacing:.07em}.brand i{font-style:normal;color:var(--red)}.top a{text-decoration:none;color:var(--muted);font-size:.9rem}.top a:hover,.top a:focus-visible{color:var(--fg)}
@@ -18,10 +23,10 @@
 </head>
 <body>
   <main class="shell">
-    <div class="top"><div class="brand">IMPES<i>.</i> REDHARNESS</div><a href="../">← 교육 홈 / Education home</a></div>
-    <p class="eyebrow">WEEK 02 · RH-CASE-01</p>
+    <div class="top"><div class="brand">IMPES<i>.</i> REDHARNESS</div><a href="../../index.html">← 교육 홈 / Education home</a></div>
+    <p class="eyebrow">DESIGN CASES · RH-CASE-01</p>
     <div class="heading"><div><h1>기존 하네스로 배우는 RedHarness 설계<span class="title-en" lang="en">Learning RedHarness Design from Existing Harnesses</span></h1><p class="intro">CAI와 PentestGPT의 한 실행 구조를 읽고, 우리 프로젝트의 역할·자료 구조·AI 작업 요청으로 연결합니다.<span class="intro-en" lang="en">Trace one run through CAI and PentestGPT, then connect the ideas to RedHarness roles, project files, and AI work requests.</span></p></div><div class="date">2026 · 09 · 21</div></div>
-    <div class="status-grid" aria-label="2주차 진행 상태 / Week 2 status">
+    <div class="status-grid" aria-label="설계 사례 자료 상태 / Design case material status">
       <div class="status-item"><span class="label">수업 / <span lang="en">Session</span></span><strong>예정 / <span lang="en">Scheduled</span></strong></div>
       <div class="status-item ready"><span class="label">자료 / <span lang="en">Materials</span></span><strong>공개 / <span lang="en">Published</span></strong></div>
       <div class="status-item ready"><span class="label">과제 / <span lang="en">Assignment</span></span><strong>한국어 공개 / <span lang="en">Korean published</span></strong></div>
@@ -32,13 +37,13 @@
     <div class="languages">
       <section class="panel" aria-labelledby="ko-heading">
         <div class="panel-head"><h2 id="ko-heading">한국어 자료</h2><span class="availability">● 공개됨</span></div>
-        <a class="resource" href="ko/"><span><strong>수업 슬라이드</strong><small>30장 · 기존 하네스로 배우는 RedHarness 설계</small></span><span class="arrow" aria-hidden="true">→</span></a>
+        <a class="resource" href="ko/index.html"><span><strong>수업 슬라이드</strong><small>30장 · 기존 하네스로 배우는 RedHarness 설계</small></span><span class="arrow" aria-hidden="true">→</span></a>
         <a class="resource" href="ko/companion.html"><span><strong>한국어 스터디 노트</strong><small>핵심 흐름·용어 비교·자가 점검</small></span><span class="arrow" aria-hidden="true">→</span></a>
         <p class="panel-note">슬라이드와 자기주도 복습용 설명 노트에서 같은 학습 범위를 확인할 수 있습니다.</p>
       </section>
       <section class="panel" aria-labelledby="en-heading" lang="en">
         <div class="panel-head"><h2 id="en-heading">English materials</h2><span class="availability">● Available</span></div>
-        <a class="resource" href="en/"><span><strong>English slides</strong><small>30 pages · Designing RedHarness from existing harnesses</small></span><span class="arrow" aria-hidden="true">→</span></a>
+        <a class="resource" href="en/index.html"><span><strong>English slides</strong><small>30 pages · Designing RedHarness from existing harnesses</small></span><span class="arrow" aria-hidden="true">→</span></a>
         <a class="resource" href="en/companion.html"><span><strong>English study notes</strong><small>Core flows, term comparison, and self-check</small></span><span class="arrow" aria-hidden="true">→</span></a>
         <p class="panel-note">The slides and self-study notes cover the same learning goals, examples, and boundaries.</p>
       </section>
@@ -46,12 +51,12 @@
 
     <div class="section-label">ASSIGNMENT</div>
     <section class="assignment" aria-labelledby="assignment-title">
-      <p class="eyebrow">담당 파트별 첫 제안 · PUBLISHED</p><h3 id="assignment-title">내 담당 파트의 하네스 구성 한 페이지 제안</h3><p>배정받은 파트의 버튼을 누르면 해당 과제만 담은 전용 페이지가 열립니다. 입력·출력, AI와 코드의 분담, 참고 구조와 다음 주 mock 확인 항목을 한 페이지로 정리합니다.</p><p class="status-note"><strong>마감:</strong> 9월 27일(일) 20:00 KST · <strong>제출:</strong> 팀장 개인 카카오톡 또는 단체 카카오톡방<br><span lang="en">The English card will be prepared after the international member's role is assigned.</span></p>
+      <p class="eyebrow">담당 파트별 첫 제안 · PUBLISHED</p><h3 id="assignment-title">내 담당 파트의 하네스 구성 한 페이지 제안</h3><p>배정받은 파트의 버튼을 누르면 해당 과제만 담은 전용 페이지가 열립니다. 입력·출력, AI와 코드의 분담, 참고 구조와 모의 연결에서 확인할 항목을 한 페이지로 정리합니다.</p><p class="status-note"><strong>마감:</strong> 9월 27일(일) 20:00 KST · <strong>제출:</strong> 팀장 개인 카카오톡 또는 단체 카카오톡방<br><span lang="en">The English card will be prepared after the international member's role is assigned.</span></p>
       <div class="assignment-links" aria-label="파트별 과제 바로가기"><a class="assignment-link" href="ko/assignment/a.html"><strong>전문 모듈 A →</strong><small>CAI의 판단→도구 루프</small></a><a class="assignment-link" href="ko/assignment/b.html"><strong>전문 모듈 B →</strong><small>PentestGPT의 작업·상태 경계</small></a><a class="assignment-link" href="ko/assignment/oracle-reporter.html"><strong>Oracle·Reporter →</strong><small>증거·상태·기록</small></a></div>
       <a class="assignment-all" href="ko/assignment.html">공통 안내와 모든 파트 보기 →</a>
     </section>
 
-    <footer class="footer"><p>RedHarness · 2026-2</p><p>2주차에는 Claude·API 실행, 설치나 프로젝트 코딩을 요구하지 않습니다.</p></footer>
+    <footer class="footer"><p>RedHarness · 2026-2</p><p>설계 사례 학습에서는 Claude·API 실행, 설치나 프로젝트 코딩을 요구하지 않습니다.</p></footer>
   </main>
 </body>
 </html>

@@ -1,10 +1,15 @@
+---
+layout: null
+redirect_from:
+  - /week-01/en/companion.html
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#08070a">
-  <title>Week 1 English Companion · RedHarness</title>
+  <title>AI Agents &amp; Harness Study Notes · RedHarness</title>
   <style>
     :root{color-scheme:dark;--bg:#08070a;--surface:#17131b;--line:#34303a;--fg:#eceaee;--muted:#bcb6c1;--red:#ff4d67;--green:#61d095}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 90% 0,rgba(221,42,69,.16),transparent 33rem),var(--bg);color:var(--fg);font:17px/1.7 system-ui,"Segoe UI",sans-serif}
@@ -16,18 +21,18 @@
 </head>
 <body>
   <main class="shell">
-    <nav aria-label="Week 1 materials"><a href="../">← Week 1 materials</a><a href="./">English slides</a><a href="../ko/companion.html" lang="ko">한국어 노트</a><a href="../../">Education home</a></nav>
-    <p class="eyebrow">REDHARNESS · WEEK 01 · STUDENT COMPANION</p>
+    <nav aria-label="Foundations materials"><a href="../hub.html">← Foundations materials</a><a href="index.html">English slides</a><a href="../ko/companion.html" lang="ko">한국어 노트</a><a href="../../../index.html">Education home</a></nav>
+    <p class="eyebrow">REDHARNESS · AGENTS &amp; HARNESSES · STUDENT COMPANION</p>
     <h1>AI Agents &amp;<br>Harness Engineering</h1>
-    <p class="lead">A self-paced English reference for the Week 1 slides—not a presentation script. Review the terms, the project flow, evidence, and safety rules at your own speed.</p>
+    <p class="lead">A self-paced English reference for the AI agents and harness slides—not a presentation script. Review the terms, the project flow, evidence, and safety rules at your own speed.</p>
 
     <h2>What you should understand</h2>
     <ol><li>How an LLM differs from an AI agent.</li><li>How a prompt differs from context.</li><li>What a harness controls.</li><li>What evidence supports or does not support an AI's claim.</li><li>The Dispatcher → Specialist → Oracle → Reporter flow.</li><li>Where RedHarness is allowed to run.</li></ol>
 
     <h2>Our semester case: RH-CASE-01</h2>
-    <p><code>RH-CASE-01</code> is the name of the <strong>first shared RedHarness learning case</strong>. <code>RH</code> means RedHarness, <code>CASE</code> is the recurring scenario we build on throughout the semester, and <code>01</code> means the first case. We add one layer to the same case each week instead of switching to an unrelated problem.</p>
+    <p><code>RH-CASE-01</code> is the name of the <strong>first shared RedHarness learning case</strong>. <code>RH</code> means RedHarness, <code>CASE</code> is the recurring scenario we build on throughout the semester, and <code>01</code> means the first case. We add one layer to the same case at each learning stage instead of switching to an unrelated problem.</p>
     <blockquote>Send a request with a class account to an authorized local login lab, confirm the required completion string in the actual response, and record the execution evidence and status.</blockquote>
-    <p>We keep this educational case throughout the semester. In Weeks 1 and 2 we do <strong>not</strong> run Claude, APIs, code, or security tools. We study prepared requests, responses, and logs. From Week 3, we add baseline execution, the shared contract, real tool calls, verification, and integration one layer at a time.</p>
+    <p>We keep this educational case throughout the semester. In the foundational concepts and design cases, we do <strong>not</strong> run Claude, APIs, code, or security tools. We study prepared requests, responses, and logs. From mock integration onward, we add baseline execution, the shared contract, real tool calls, verification, and integration one layer at a time.</p>
 
     <h2>The complete flow</h2>
     <pre>Task input → Dispatcher → Specialist Module A or B
@@ -66,7 +71,7 @@ Agent: “I used an approved tool, observed the result,
 
     <h2>Evidence and status</h2>
     <div class="table-wrap"><table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td>PASS</td><td>External success evidence is present</td></tr><tr><td>FAIL</td><td>Executed, with evidence of failure</td></tr><tr><td>UNKNOWN</td><td>Executed, but evidence is insufficient for a verdict</td></tr><tr><td>NOT_RUN</td><td>Not actually executed</td></tr></tbody></table></div>
-    <p>“The test passed” is only a sentence. A reliable result points to originals that another person can inspect. The following is a <strong>conceptual example</strong>, not a real Week 1 run:</p>
+    <p>“The test passed” is only a sentence. A reliable result points to originals that another person can inspect. The following is a <strong>conceptual example</strong>, not a real run:</p>
     <pre>{
   "status": "PASS",
   "claim": "Required completion string found",
@@ -88,10 +93,10 @@ Agent: “I used an approved tool, observed the result,
     <h2>Self-check</h2>
     <ol><li>What can an agent do that a basic LLM call cannot do by itself?</li><li>Why is a prompt only one part of context?</li><li>Why does MCP alone not create an agent?</li><li>Which layer enforces a limit of ten requests?</li><li>Why is an AI's “I completed the test” not proof?</li><li>How do UNKNOWN and NOT_RUN differ?</li><li>Who checks original response evidence?</li><li>Which targets may RedHarness access automatically?</li></ol>
 
-    <h2>Preparation for Week 2</h2>
+    <h2>Preparation for the Design Cases</h2>
     <p>When the team lead provides the static RH-CASE-01 request/response example, mark the apparent target, user-supplied values, result, and possible success evidence. Note two unfamiliar words. For “Check the login problem,” identify missing role, goal, constraints, and done condition. List your preferred modules or vulnerability areas and your preferred work style: prompt/reasoning, execution/logging, verification, or documentation/explanation.</p>
-    <p>You do not need to know all HTTP terminology yet. In Week 2 we divide the same login request into method, address, headers, and body.</p>
-    <p><a class="button" href="./">Return to English slides ↑</a></p>
+    <p>You do not need to know all HTTP terminology yet. In the design cases, we divide the same login request into method, address, headers, and body.</p>
+    <p><a class="button" href="index.html">Return to English slides ↑</a></p>
   </main>
 </body>
 </html>
